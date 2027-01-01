@@ -22,3 +22,11 @@ s = "anagram"
 t = "nagaram"
 # Expected: True
 print(is_anagram(s, t))
+
+
+# An alternative using modern Python
+
+# from collections import Counter
+
+# def is_anagram(s: str, t: str) -> bool:
+#     return Counter(s) == Counter(t)
